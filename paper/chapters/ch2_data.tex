@@ -7,7 +7,7 @@
 \section{Вихідний корпус і формування фрагментів}
 \label{sec:pipeline}
 
-Використано корпус NapierOne~\cite{napierone} --- сучасну альтернативу Govdocs1 для досліджень у цифровій криміналістиці та виявленні програм-вимагачів: підмножини ZIP-DEFLATE-tiny, 7ZIP-LZMA-tiny і 7ZIP-LZMA2-tiny (по 100 архівів), JPG-q100-small, PDF-small, DOCX-small, XLSX-small, PNG-FROM-WEB-small (по 1000 файлів) та MP4-tiny (100 відеофайлів, усі з відео H.264). Цілісність архівів перевірено за опублікованими контрольними сумами. Формат, алгоритм стиснення чи кодек (наприклад, фільтри FlateDecode, DCTDecode, JPXDecode, JBIG2Decode, CCITTFaxDecode у PDF) зберігаються в метаданих кожного фрагмента. Процедура, що перетворює файли на фрагменти вигляду~\eqref{eq:fragment}, реалізована програмно; її схему наведено на рис.~\ref{fig:pipeline} та в алгоритмі~\ref{alg:pipeline}.
+Використано корпус NapierOne~\cite{napierone} --- сучасну альтернативу Govdocs1 для досліджень у цифровій криміналістиці та виявленні програм-вимагачів: підмножини ZIP-DEFLATE-tiny, 7ZIP-LZMA-tiny і 7ZIP-LZMA2-tiny (по 100 архівів), JPG-q100-small, PDF-small, DOCX-small, XLSX-small, PNG-FROM-WEB-small (по 1000 файлів) та MP4-tiny (100 відеофайлів, усі з відео H.264). Цілісність архівів перевірено за опублікованими контрольними сумами. Формат, алгоритм стиснення чи кодек (наприклад, фільтри FlateDecode, DCTDecode, JPXDecode, JBIG2Decode, CCITTFaxDecode у PDF) зберігаються в метаданих кожного фрагмента. Процедура, що перетворює файли на фрагменти вигляду~\eqref{eq:fragment}, реалізована програмно (вихідний код опубліковано в репозиторії~\cite{ref22}); її схему наведено на рис.~\ref{fig:pipeline} та в алгоритмі~\ref{alg:pipeline}.
 
 \begin{figure}[htbp]
 \centering
